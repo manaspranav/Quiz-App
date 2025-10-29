@@ -1,6 +1,6 @@
-# adv_basics
+# Quiz-App
 
-A new Flutter project.
+Created a quiz app using Flutter.
 
 ## Getting Started
 
